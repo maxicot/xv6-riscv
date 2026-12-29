@@ -1,3 +1,6 @@
+#ifndef _FS_H_XV6_RISCV
+#define _FS_H_XV6_RISCV
+
 // On-disk file system format.
 // Both the kernel and user programs use this header file.
 
@@ -59,3 +62,5 @@ struct dirent {
   ushort inum;
   char name[DIRSIZ] __attribute__((nonstring));
 };
+
+#endif

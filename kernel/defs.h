@@ -28,6 +28,10 @@ int             kexec(char*, char**);
 
 // file.c
 struct file*    filealloc(void);
+int             mutexalloc(struct file**);
+void            mutexclose(struct sleeplock*);
+int             mutexlock(struct file*);
+int             mutexunlock(struct file*);
 void            fileclose(struct file*);
 struct file*    filedup(struct file*);
 void            fileinit(void);
